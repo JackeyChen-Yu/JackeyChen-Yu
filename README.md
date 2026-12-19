@@ -5,7 +5,7 @@
   <img src="./assets/header-light.svg" width="100%" alt="Xinyu Chen · AI agents and information retrieval · @JackeyChen-Yu">
 </picture>
 
-I'm an MSc student in Artificial Intelligence at **The Chinese University of Hong Kong**. I build tools for reading papers and study how AI agents decide what to retrieve, which tool to call, and when to search again.
+MSc in Artificial Intelligence @ CUHK | Exploring intelligent agents, multi-agent systems, and LLM-powered information retrieval.
 
 ## Selected work
 
