@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 231" width="800" height="231">
+<title>Language shares by bytes and commits per default branch</title>
+<rect width="800" height="231" rx="14" fill="#101f2e"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="24" y="32" fill="#b4c6d8" font-size="14" font-weight="600" text-anchor="start">REPOSITORY</text>
+<text x="217" y="32" fill="#b4c6d8" font-size="14" font-weight="600" text-anchor="start">LANGUAGES BY BYTES</text>
+<text x="641" y="32" fill="#b4c6d8" font-size="14" font-weight="600" text-anchor="end">PYTHON</text>
+<text x="776" y="32" fill="#b4c6d8" font-size="14" font-weight="600" text-anchor="end">COMMITS</text>
+<text x="24" y="69" fill="#e7f2ff" font-size="19" font-weight="600" text-anchor="start">ResearchOS</text>
+<text x="641" y="69" fill="#e7f2ff" font-size="19" font-weight="400" text-anchor="end">81.1%</text>
+<text x="776" y="69" fill="#e7f2ff" font-size="19" font-weight="400" text-anchor="end">7</text>
+<clipPath id="bar0"><rect x="217" y="55" width="314" height="16" rx="5"/></clipPath>
+<g clip-path="url(#bar0)">
+<rect x="217.000" y="55" width="254.654" height="16" fill="#358ace"><title>Python 81.1%</title></rect>
+<rect x="471.654" y="55" width="25.748" height="16" fill="#22b09a"><title>Vue 8.2%</title></rect>
+<rect x="497.402" y="55" width="33.598" height="16" fill="#99a7bd"><title>Other 10.7%</title></rect>
+</g>
+<text x="24" y="116" fill="#e7f2ff" font-size="19" font-weight="600" text-anchor="start">Paper Search</text>
+<text x="641" y="116" fill="#e7f2ff" font-size="19" font-weight="400" text-anchor="end">58.4%</text>
+<text x="776" y="116" fill="#e7f2ff" font-size="19" font-weight="400" text-anchor="end">10</text>
+<clipPath id="bar1"><rect x="217" y="102" width="314" height="16" rx="5"/></clipPath>
+<g clip-path="url(#bar1)">
+<rect x="217.000" y="102" width="183.376" height="16" fill="#358ace"><title>Python 58.4%</title></rect>
+<rect x="400.376" y="102" width="130.624" height="16" fill="#f09563"><title>HTML 41.6%</title></rect>
+</g>
+<text x="24" y="163" fill="#e7f2ff" font-size="19" font-weight="600" text-anchor="start">Record Linkage</text>
+<text x="641" y="163" fill="#e7f2ff" font-size="19" font-weight="400" text-anchor="end">100.0%</text>
+<text x="776" y="163" fill="#e7f2ff" font-size="19" font-weight="400" text-anchor="end">8</text>
+<clipPath id="bar2"><rect x="217" y="149" width="314" height="16" rx="5"/></clipPath>
+<g clip-path="url(#bar2)">
+<rect x="217.000" y="149" width="314.000" height="16" fill="#358ace"><title>Python 100.0%</title></rect>
+</g>
+<circle cx="30" cy="205" r="6" fill="#358ace"/>
+<text x="44" y="211" fill="#b4c6d8" font-size="17" font-weight="400" text-anchor="start">Python</text>
+<circle cx="135" cy="205" r="6" fill="#22b09a"/>
+<text x="149" y="211" fill="#b4c6d8" font-size="17" font-weight="400" text-anchor="start">Vue</text>
+<circle cx="240" cy="205" r="6" fill="#f09563"/>
+<text x="254" y="211" fill="#b4c6d8" font-size="17" font-weight="400" text-anchor="start">HTML</text>
+<circle cx="345" cy="205" r="6" fill="#99a7bd"/>
+<text x="359" y="211" fill="#b4c6d8" font-size="17" font-weight="400" text-anchor="start">Other</text>
+<text x="776" y="211" fill="#b4c6d8" font-size="16" font-weight="400" text-anchor="end">Default branch commits</text>
+</g></svg>

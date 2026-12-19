@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 282" width="420" height="282">
+<title>Python share by bytes and default branch commits</title>
+<rect width="420" height="282" rx="14" fill="#101f2e"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#e7f2ff">
+<text x="20" y="32" font-weight="600">ResearchOS</text>
+<text x="400" y="32" text-anchor="end">7 commits</text>
+<rect x="20" y="47" width="212" height="11" rx="5" fill="#b4c6d8" opacity=".23"/>
+<rect x="20" y="47" width="171.93" height="11" rx="5" fill="#358ace"/>
+<text x="400" y="58" fill="#b4c6d8" text-anchor="end">81.1% Python</text>
+<text x="20" y="108" font-weight="600">Paper Search</text>
+<text x="400" y="108" text-anchor="end">10 commits</text>
+<rect x="20" y="123" width="212" height="11" rx="5" fill="#b4c6d8" opacity=".23"/>
+<rect x="20" y="123" width="123.81" height="11" rx="5" fill="#358ace"/>
+<text x="400" y="134" fill="#b4c6d8" text-anchor="end">58.4% Python</text>
+<text x="20" y="184" font-weight="600">Record Linkage</text>
+<text x="400" y="184" text-anchor="end">8 commits</text>
+<rect x="20" y="199" width="212" height="11" rx="5" fill="#b4c6d8" opacity=".23"/>
+<rect x="20" y="199" width="212.00" height="11" rx="5" fill="#358ace"/>
+<text x="400" y="210" fill="#b4c6d8" text-anchor="end">100.0% Python</text>
+<text x="20" y="264" font-size="15" fill="#b4c6d8">Language bytes · Default branch commits</text>
+</g></svg>
